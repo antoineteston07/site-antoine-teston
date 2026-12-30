@@ -112,7 +112,6 @@ sup { font-size: .7em; line-height: 0; }
 .sommaire li a { display: block; padding-block: .65rem; text-decoration: none; }
 .sommaire li a:hover { color: var(--bleu); text-decoration: underline; }
 .encart { margin-top: 2rem; padding: 1.5rem; background: var(--fond); }
-.encart .tel { display: inline-block; padding-block: .5rem; font-size: 1.15rem; font-weight: 560; color: var(--bleu); }
 .encart .bouton { display: flex; margin-top: .75rem; padding-inline: 1rem; }
 .matiere + .matiere { margin-top: clamp(3rem, 5vw, 4.5rem); padding-top: clamp(2.5rem, 4vw, 3.5rem); border-top: 1px solid var(--trait); }
 .matiere > p { margin-top: 1.1rem; max-width: 70ch; }
@@ -132,13 +131,6 @@ sup { font-size: .7em; line-height: 0; }
 .lignes dt { font-weight: 600; color: var(--bleu); }
 .lignes dd { color: var(--gris); }
 
-/* Délais */
-.delais table { width: 100%; border-collapse: collapse; margin-top: 2rem; text-align: left; }
-.delais th, .delais td { padding: 1.1rem 1.5rem 1.1rem 0; border-top: 1px solid var(--trait); vertical-align: top; }
-.delais thead th { border-top: 0; font-weight: 500; color: var(--gris); padding-block: .5rem; }
-.delais tbody th { font-weight: 600; color: var(--bleu); width: 32%; }
-.delais .duree { font-weight: 600; color: var(--bleu); white-space: nowrap; width: 9rem; }
-.delais tbody tr:last-child > * { border-bottom: 1px solid var(--trait); }
 .note { margin-top: 1.5rem; max-width: 80ch; color: var(--gris); }
 
 /* Contact */
@@ -210,10 +202,6 @@ html:not(.js) .saisie form { display: none; }
   .portrait { min-height: 0; aspect-ratio: 1; }
   .lignes > div { grid-template-columns: 1fr; }
   .matiere > ul { grid-template-columns: 1fr; }
-  .delais thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
-  .delais table, .delais tbody { display: block; }
-  .delais tr { display: block; padding-block: 1.1rem; border-top: 1px solid var(--trait); }
-  .delais tbody th, .delais tbody td, .delais tbody tr:last-child > * { display: block; width: auto; padding: .15rem 0; border: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
