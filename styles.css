@@ -152,6 +152,31 @@ sup { font-size: .7em; line-height: 0; }
 .contact .bouton { background: var(--blanc); border-color: var(--blanc); color: var(--bleu); margin-top: 2rem; }
 .contact .bouton:hover { background: #dfe7ef; }
 
+/* Page contact : coordonnées à gauche, formulaire à droite */
+.page-contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.infos { padding: var(--section) clamp(2rem, 5vw, 5rem) var(--section) max(var(--marge), calc((100vw - 80rem) / 2)); }
+.infos > p { margin-top: 1.25rem; max-width: 52ch; }
+.infos .coordonnees { margin-top: 2.5rem; }
+.infos .coordonnees div, .infos .coordonnees div:last-child { border-color: var(--trait); }
+.infos .coordonnees dt { color: var(--gris); }
+.infos .coordonnees dd { color: var(--bleu); font-weight: 560; }
+.saisie { background: var(--bleu); color: var(--blanc); padding: var(--section) max(var(--marge), calc((100vw - 80rem) / 2)) var(--section) clamp(2rem, 5vw, 5rem); }
+.saisie h2 { color: var(--blanc); }
+html:not(.js) .saisie form { display: none; }
+.champs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-block: 1.75rem; }
+.champs p { display: flex; flex-direction: column; justify-content: flex-end; }
+.champs .entier { grid-column: 1 / -1; }
+.champs label { margin-bottom: .4rem; }
+.champs input, .champs select, .champs textarea { width: 100%; min-height: 3rem; padding: .65rem .85rem; border: 1px solid var(--blanc); border-radius: 2px; background: var(--blanc); color: var(--encre); font: inherit; }
+.champs textarea { resize: vertical; }
+.saisie :focus-visible { outline-color: #9cc3ea; }
+.aide { margin-top: .75rem; color: var(--clair); font-size: 1rem; }
+.saisie .bouton { background: var(--blanc); border-color: var(--blanc); color: var(--bleu); font-family: inherit; font-size: inherit; cursor: pointer; }
+.saisie .bouton:hover { background: #dfe7ef; }
+.suite-envoi:not(:empty) { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #28486a; }
+.suite-envoi .bouton { margin-top: 1rem; }
+.menu .bouton[aria-current] { text-decoration: none; }
+
 /* Pied */
 .pied { background: var(--bleu); color: var(--clair); padding: 2.5rem var(--marge); border-top: 1px solid #28486a; }
 .pied .large { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; }
@@ -178,6 +203,8 @@ sup { font-size: .7em; line-height: 0; }
   .sommaire { position: static; }
 }
 @media (max-width: 48rem) {
+  .page-contact, .champs { grid-template-columns: 1fr; }
+  .infos, .saisie { padding-inline: var(--marge); }
   .accueil { grid-template-columns: 1fr; }
   .accueil .texte { padding: 3rem var(--marge); }
   .portrait { min-height: 0; aspect-ratio: 1; }
